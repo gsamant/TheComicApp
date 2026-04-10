@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0a00"/>
+      <stop offset="100%" stop-color="#3d1f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg3)" rx="4"/>
+  
+        <rect x="30" y="30" width="440" height="260" rx="8" fill="#231509" stroke="#ff9800" stroke-width="2"/>
+        <text x="250" y="130" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff9800" font-family="Comic Sans MS, cursive">CREAK...</text>
+        <text x="250" y="175" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">The door opens on its own.</text>
+      
+        <rect x="30" y="310" width="440" height="260" rx="8" fill="#1a0f05" stroke="#ff9800" stroke-width="2"/>
+        <text x="250" y="410" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff9800" font-family="Comic Sans MS, cursive">Who goes there?</text>
+        <text x="250" y="455" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">Footsteps echo in the dark hall.</text>
+      <text x="490" y="590" text-anchor="end" font-size="12" fill="#666" font-family="sans-serif">Page 3</text>
+</svg>

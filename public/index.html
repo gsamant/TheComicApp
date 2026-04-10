@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TheComicApp</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 TheComicApp</h1>
+    <div class="comic-selector">
+      <label for="comic-dropdown">Choose a comic:</label>
+      <select id="comic-dropdown">
+        <option value="">-- Select a Comic --</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div id="placeholder" class="placeholder">
+      <p>Select a comic from the dropdown to start reading!</p>
+    </div>
+
+    <div id="book-viewer" class="book-viewer hidden">
+      <div class="book">
+        <button class="nav-btn prev-btn" id="prev-btn" title="Previous page">&#9664;</button>
+        <div class="book-spread">
+          <div class="page page-left" id="page-left">
+            <img id="img-left" src="" alt="Left page" />
+            <span class="page-number" id="num-left"></span>
+          </div>
+          <div class="book-spine"></div>
+          <div class="page page-right" id="page-right">
+            <img id="img-right" src="" alt="Right page" />
+            <span class="page-number" id="num-right"></span>
+          </div>
+        </div>
+        <button class="nav-btn next-btn" id="next-btn" title="Next page">&#9654;</button>
+      </div>
+      <div class="page-info">
+        <span id="page-info-text"></span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Use arrow keys or buttons to flip pages</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

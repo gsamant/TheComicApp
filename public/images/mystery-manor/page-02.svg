@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0a00"/>
+      <stop offset="100%" stop-color="#3d1f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg2)" rx="4"/>
+  
+        <rect x="30" y="30" width="440" height="260" rx="8" fill="#1e1209" stroke="#ff9800" stroke-width="2"/>
+        <text x="250" y="130" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff9800" font-family="Comic Sans MS, cursive">You are invited...</text>
+        <text x="250" y="175" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">A letter arrives at midnight.</text>
+      
+        <rect x="30" y="310" width="440" height="260" rx="8" fill="#2a1a0f" stroke="#ff9800" stroke-width="2"/>
+        <text x="250" y="410" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff9800" font-family="Comic Sans MS, cursive">THE MANOR</text>
+        <text x="250" y="455" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">The old manor looms in the fog.</text>
+      <text x="490" y="590" text-anchor="end" font-size="12" fill="#666" font-family="sans-serif">Page 2</text>
+</svg>

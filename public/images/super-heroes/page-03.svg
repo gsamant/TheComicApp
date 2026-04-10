@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a002e"/>
+      <stop offset="100%" stop-color="#3a0060"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg3)" rx="4"/>
+  
+        <rect x="30" y="30" width="440" height="260" rx="8" fill="#1e003a" stroke="#ff2d55" stroke-width="2"/>
+        <text x="250" y="130" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff2d55" font-family="Comic Sans MS, cursive">** BOOM! **</text>
+        <text x="250" y="175" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">First test of super strength!</text>
+      
+        <rect x="30" y="310" width="440" height="260" rx="8" fill="#280048" stroke="#ff2d55" stroke-width="2"/>
+        <text x="250" y="410" text-anchor="middle" font-size="28" font-weight="bold" fill="#ff2d55" font-family="Comic Sans MS, cursive">The city needs me!</text>
+        <text x="250" y="455" text-anchor="middle" font-size="14" fill="#ccc" font-family="Georgia, serif" font-style="italic">A hero is born.</text>
+      <text x="490" y="590" text-anchor="end" font-size="12" fill="#666" font-family="sans-serif">Page 3</text>
+</svg>
